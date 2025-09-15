@@ -1,18 +1,21 @@
 # SubEx - Professional Cryptocurrency Exchange Platform
 
-![SubEx Logo](https://via.placeholder.com/800x200/1a1a2e/ffffff?text=SubEx+Crypto+Exchange)
+![SubEx Banner](https://via.placeholder.com/800x200/1a1a2e/ffffff?text=SubEx+Crypto+Exchange)
 
 > Next-generation cryptocurrency exchange platform built with modern web technologies and AI-assisted development.
 
+[![GitHub](https://img.shields.io/badge/GitHub-akbulutburak%2Fsubex--crypto--exchange-181717?logo=github)](https://github.com/akbulutburak/subex-crypto-exchange)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2.5-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)](https://typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8?logo=tailwind-css)](https://tailwindcss.com/)
 [![React Query](https://img.shields.io/badge/React%20Query-5.0-ff4154?logo=react-query)](https://tanstack.com/query)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🌟 Live Demo
 
-- **Frontend**: [https://subex-crypto.vercel.app](https://subex-crypto.vercel.app) *(Coming Soon)*
-- **API Documentation**: `http://localhost:7070` *(Local)*
+- **GitHub Repository**: [https://github.com/akbulutburak/subex-crypto-exchange](https://github.com/akbulutburak/subex-crypto-exchange)
+- **Frontend Demo**: [https://subex-crypto.vercel.app](https://subex-crypto.vercel.app) *(Deploy after setup)*
+- **API Documentation**: `http://localhost:7070` *(Local Development)*
 
 ## 🚀 Features
 
@@ -78,7 +81,7 @@
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/subex-crypto-exchange.git
+git clone https://github.com/akbulutburak/subex-crypto-exchange.git
 cd subex-crypto-exchange
 ```
 
@@ -340,9 +343,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Documentation**: [docs/](./docs/)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/subex-crypto-exchange/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/subex-crypto-exchange/discussions)
+- **Documentation**: [docs/](https://github.com/akbulutburak/subex-crypto-exchange/tree/main/docs)
+- **Issues**: [GitHub Issues](https://github.com/akbulutburak/subex-crypto-exchange/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/akbulutburak/subex-crypto-exchange/discussions)
 
 ---
 
