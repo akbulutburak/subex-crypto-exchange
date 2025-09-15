@@ -114,9 +114,11 @@ export default function TransfersPage() {
   // Check URL params for auto-opening form
   useEffect(() => {
     const type = searchParams.get('type')
-    if (type === 'deposit' || type === 'withdraw') {
+    if (type === 'deposit') {
+      setShowDepositModal(true)
+      setActiveTab(type)
+    } else if (type === 'withdraw') {
       setShowForm(true)
-      // Set the active tab to match the URL parameter
       setActiveTab(type)
     }
   }, [searchParams])

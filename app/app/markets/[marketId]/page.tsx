@@ -65,10 +65,13 @@ export default function MarketTradePage() {
       
       const orderData = {
         marketId,
+        symbol: marketId, // Add symbol field for compatibility
         side: 'buy',
         type: buyOrderType,
         amount: buyOrderForm.state.data.amount,
+        quantity: buyOrderForm.state.data.amount, // Add quantity field for compatibility
         price: buyOrderType === 'market' ? undefined : buyOrderForm.state.data.price,
+        status: 'open', // Default status for new orders
         userId: session.user.id
       }
       
@@ -103,10 +106,13 @@ export default function MarketTradePage() {
       
       const orderData = {
         marketId,
+        symbol: marketId, // Add symbol field for compatibility
         side: 'sell',
         type: sellOrderType,
         amount: sellOrderForm.state.data.amount,
+        quantity: sellOrderForm.state.data.amount, // Add quantity field for compatibility
         price: sellOrderType === 'market' ? undefined : sellOrderForm.state.data.price,
+        status: 'open', // Default status for new orders
         userId: session.user.id
       }
       
@@ -771,7 +777,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/ADA-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'ADA-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('ADA')} alt="ADA" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">ADA/USDT</span>
@@ -782,7 +788,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/SOL-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'SOL-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('SOL')} alt="SOL" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">SOL/USDT</span>
@@ -793,7 +799,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/DOT-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'DOT-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('DOT')} alt="DOT" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">DOT/USDT</span>
@@ -804,7 +810,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/AVAX-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'AVAX-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('AVAX')} alt="AVAX" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">AVAX/USDT</span>
@@ -815,7 +821,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/MATIC-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'MATIC-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('MATIC')} alt="MATIC" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">MATIC/USDT</span>
@@ -826,7 +832,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/LINK-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'LINK-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('LINK')} alt="LINK" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">LINK/USDT</span>
@@ -837,7 +843,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/UNI-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'UNI-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('UNI')} alt="UNI" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">UNI/USDT</span>
@@ -848,7 +854,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/LTC-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'LTC-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('LTC')} alt="LTC" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">LTC/USDT</span>
@@ -859,7 +865,7 @@ export default function MarketTradePage() {
                     </div>
                   </Link>
 
-                  <Link href="/app/markets/XRP-USDT" className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
+                  <Link href={{ pathname: '/app/markets/[marketId]', params: { marketId: 'XRP-USDT' } }} className="flex justify-between items-center p-2 hover:bg-gray-100 dark:hover:bg-slate-800/50 rounded cursor-pointer">
                     <div className="flex items-center space-x-2">
                       <img src={getCryptoLogo('XRP')} alt="XRP" className="w-4 h-4" />
                       <span className="text-gray-900 dark:text-white font-medium">XRP/USDT</span>

@@ -237,6 +237,29 @@ export default function PortfolioPage() {
   const portfolioChange = 2.34 // +2.34%
   const portfolioChangeValue = 1124.56 // +$1124.56
 
+  // Helper function to generate market ID for trading pairs
+  const getMarketId = (baseAsset: string): string => {
+    // Ensure asset symbol is uppercase for consistency
+    const asset = baseAsset.toUpperCase()
+    
+    // Most assets pair with USDT, except USDT itself pairs with BTC
+    if (asset === 'USDT') {
+      return 'USDT-BTC'
+    }
+    return `${asset}-USDT`
+  }
+
+  // Helper function to generate trade URL with type safety
+  const getTradeUrl = (asset: string): string => {
+    if (!asset || typeof asset !== 'string') {
+      console.warn('Invalid asset provided to getTradeUrl:', asset)
+      return '/app/markets' // Fallback to markets page
+    }
+    
+    const marketId = getMarketId(asset)
+    return `/app/markets/${marketId}`
+  }
+
   if (sessionLoading || balancesQuery.isLoading) {
     return (
       <div className="min-h-screen bg-white dark:bg-slate-900 text-gray-900 dark:text-white transition-colors duration-200">
@@ -750,10 +773,16 @@ export default function PortfolioPage() {
                           {t('Withdraw')}
                         </Button>
                       </Link>
-                      <Button size="sm" variant="ghost" className="text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-400/10 text-xs px-3 py-1 w-full">
-                        <BarChart3 className="w-3 h-3 mr-1" />
-                        {t('Trade')}
-                      </Button>
+                      <Link 
+                        href={getTradeUrl(item.asset.symbol)} 
+                        className="w-full"
+                        title={`Trade ${item.asset.symbol}/${item.asset.symbol === 'USDT' ? 'BTC' : 'USDT'}`}
+                      >
+                        <Button size="sm" variant="ghost" className="text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-400/10 text-xs px-3 py-1 w-full">
+                          <BarChart3 className="w-3 h-3 mr-1" />
+                          {t('Trade')}
+                        </Button>
+                      </Link>
                     </div>
 
                     {/* Mobile Actions - Enhanced Layout */}
@@ -771,10 +800,16 @@ export default function PortfolioPage() {
                             {t('Withdraw')}
                           </Button>
                         </Link>
-                        <Button size="sm" variant="ghost" className="text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-400/10 text-xs flex-1">
-                          <BarChart3 className="w-3 h-3 mr-1" />
-                          {t('Trade')}
-                        </Button>
+                        <Link 
+                          href={getTradeUrl(item.asset.symbol)} 
+                          className="flex-1"
+                          title={`Trade ${item.asset.symbol}/${item.asset.symbol === 'USDT' ? 'BTC' : 'USDT'}`}
+                        >
+                          <Button size="sm" variant="ghost" className="text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-400/10 text-xs w-full">
+                            <BarChart3 className="w-3 h-3 mr-1" />
+                            {t('Trade')}
+                          </Button>
+                        </Link>
                       </div>
                     </div>
                   </motion.div>

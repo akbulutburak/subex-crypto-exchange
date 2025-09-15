@@ -12,12 +12,14 @@ import { Button } from '@/components/ui/button'
 interface Order {
   id: number
   userId: number
-  symbol: string
+  symbol?: string // Market ID (e.g., BTC-USDT)
+  marketId?: string // Alternative field name
   side: 'buy' | 'sell'
   type: 'market' | 'limit'
   status: 'open' | 'filled' | 'cancelled' | 'partial'
   price: string
-  quantity: string
+  quantity?: string // Alternative field name
+  amount?: string // Alternative field name
   filled: string
   remaining: string
   createdAt: string
@@ -35,6 +37,66 @@ export default function OrdersPage() {
 
   const user = session?.user
   const userId = session?.userId
+
+  // Helper functions for order data
+  const getOrderSymbol = (order: Order): string => {
+    const symbol = order.symbol || order.marketId || 'UNKNOWN-PAIR'
+    // Clean up the symbol display - remove redundant parts
+    return symbol.replace(/[-_]/g, '/') // Convert BTC-USDT to BTC/USDT for better readability
+  }
+
+  const getOrderSide = (order: Order): string => {
+    return order.side?.toUpperCase() || 'UNKNOWN'
+  }
+
+  const getOrderType = (order: Order): string => {
+    return order.type?.toUpperCase() || 'UNKNOWN'
+  }
+
+  const getOrderStatus = (order: Order): string => {
+    // Default to 'OPEN' for new orders if status is missing
+    return order.status?.toUpperCase() || 'OPEN'
+  }
+
+  const getOrderQuantity = (order: Order): string => {
+    const quantity = order.quantity || order.amount || '0'
+    const numQuantity = parseFloat(quantity)
+    
+    // Smart formatting based on quantity size
+    if (numQuantity >= 1000000) {
+      return `${(numQuantity / 1000000).toFixed(2)}M`
+    } else if (numQuantity >= 1000) {
+      return `${(numQuantity / 1000).toFixed(2)}K`
+    } else if (numQuantity >= 1) {
+      return numQuantity.toLocaleString(undefined, { maximumFractionDigits: 4 })
+    } else {
+      return numQuantity.toFixed(8).replace(/\.?0+$/, '') // Remove trailing zeros
+    }
+  }
+
+  const getOrderPrice = (order: Order): string => {
+    const price = order.price || '0'
+    const numPrice = parseFloat(price)
+    
+    // Smart formatting based on price size
+    if (numPrice >= 1000) {
+      return numPrice.toLocaleString(undefined, { maximumFractionDigits: 2 })
+    } else if (numPrice >= 1) {
+      return numPrice.toFixed(4)
+    } else {
+      return numPrice.toFixed(8).replace(/\.?0+$/, '') // Remove trailing zeros
+    }
+  }
+
+  // Get the base and quote assets from symbol
+  const getAssetPair = (order: Order): { base: string; quote: string } => {
+    const symbol = order.symbol || order.marketId || 'UNKNOWN-PAIR'
+    const parts = symbol.split(/[-_/]/)
+    return {
+      base: parts[0] || 'UNKNOWN',
+      quote: parts[1] || 'PAIR'
+    }
+  }
 
   // Fetch user orders
   const ordersQuery = useQuery({
@@ -226,9 +288,9 @@ export default function OrdersPage() {
                   <div className="lg:hidden space-y-3">
                     <div className="flex items-center justify-between">
                       <div>
-                        <div className="font-medium text-gray-900 dark:text-white">{order.symbol}</div>
+                        <div className="font-medium text-gray-900 dark:text-white">{getOrderSymbol(order)}</div>
                         <div className="text-sm text-gray-500 dark:text-slate-400">
-                          {order.side?.toUpperCase() || 'UNKNOWN'} • {order.type?.toUpperCase() || 'UNKNOWN'}
+                          {getOrderSide(order)} • {getOrderType(order)}
                         </div>
                       </div>
                       <div className={`px-3 py-1 rounded-full text-xs font-medium ${
@@ -237,24 +299,24 @@ export default function OrdersPage() {
                         order.status === 'cancelled' ? 'text-red-400 bg-red-400/10' :
                         'text-yellow-400 bg-yellow-400/10'
                       }`}>
-                        {order.status?.toUpperCase() || 'UNKNOWN'}
+                        {getOrderStatus(order)}
                       </div>
                     </div>
                     <div className="grid grid-cols-2 gap-4 text-sm">
                       <div>
                         <div className="text-gray-500 dark:text-slate-400">{t('Price')}</div>
-                        <div className="font-mono text-gray-900 dark:text-white">${parseFloat(order.price || '0').toLocaleString()}</div>
+                        <div className="font-mono text-gray-900 dark:text-white">${getOrderPrice(order)}</div>
                       </div>
                       <div>
                         <div className="text-gray-500 dark:text-slate-400">{t('Quantity')}</div>
-                        <div className="font-mono text-gray-900 dark:text-white">{parseFloat(order.quantity || '0').toLocaleString()}</div>
+                        <div className="font-mono text-gray-900 dark:text-white">{getOrderQuantity(order)}</div>
                       </div>
                     </div>
                     <div className="flex items-center justify-between">
                       <div className="text-xs text-gray-400 dark:text-slate-400">
                         {new Date(order.createdAt).toLocaleDateString()}
                       </div>
-                      {order.status === 'open' && (
+                      {(order.status === 'open' || !order.status) && (
                         <Button
                           size="sm"
                           variant="ghost"
@@ -273,16 +335,16 @@ export default function OrdersPage() {
                   <div className="hidden lg:flex lg:items-center lg:justify-between">
                     <div className="flex items-center space-x-3">
                       <div>
-                        <div className="font-medium text-gray-900 dark:text-white">{order.symbol}</div>
+                        <div className="font-medium text-gray-900 dark:text-white">{getOrderSymbol(order)}</div>
                         <div className="text-sm text-gray-500 dark:text-slate-400">
-                          {order.side?.toUpperCase() || 'UNKNOWN'} • {order.type?.toUpperCase() || 'UNKNOWN'}
+                          {getOrderSide(order)} • {getOrderType(order)}
                         </div>
                       </div>
                     </div>
                     <div className="text-center">
-                      <div className="font-mono text-gray-900 dark:text-white">${parseFloat(order.price || '0').toLocaleString()}</div>
+                      <div className="font-mono text-gray-900 dark:text-white">${getOrderPrice(order)}</div>
                       <div className="text-sm text-gray-500 dark:text-slate-400">
-                        {parseFloat(order.quantity || '0').toLocaleString()}
+                        {getOrderQuantity(order)}
                       </div>
                     </div>
                     <div className="text-center">
@@ -292,14 +354,14 @@ export default function OrdersPage() {
                         order.status === 'cancelled' ? 'text-red-400 bg-red-400/10' :
                         'text-yellow-400 bg-yellow-400/10'
                       }`}>
-                        {order.status?.toUpperCase() || 'UNKNOWN'}
+                        {getOrderStatus(order)}
                       </div>
                       <div className="text-xs text-gray-400 dark:text-slate-400 mt-1">
                         {new Date(order.createdAt).toLocaleDateString()}
                       </div>
                     </div>
                     <div className="text-center">
-                      {order.status === 'open' ? (
+                      {(order.status === 'open' || !order.status) ? (
                         <Button
                           size="sm"
                           variant="ghost"

@@ -57,9 +57,29 @@ interface Ticker {
   low?: string | number
 }
 
+interface BalanceData {
+  id: number
+  userId: number
+  asset: string
+  total: string
+  available: string
+  locked: string
+}
+
+interface Session {
+  user?: {
+    id: number
+    name: string
+  }
+}
+
 interface OrderFormProps {
   marketId: string
   ticker?: Ticker | null
+  balances: BalanceData[]
+  session?: Session | null
+  side: 'buy' | 'sell'
+  onOrderSuccess?: () => void
 }
 
 export function OrderForm({ marketId, ticker }: OrderFormProps) {
