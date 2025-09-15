@@ -14,9 +14,10 @@
 ## 🌟 Live Demo
 
 - **GitHub Repository**: [https://github.com/akbulutburak/subex-crypto-exchange](https://github.com/akbulutburak/subex-crypto-exchange)
-- **Frontend Demo**: [https://subex-crypto.vercel.app](https://subex-crypto.vercel.app) *(Deploy after setup)*
+- **Frontend Demo**: [https://subex-crypto-exchange.vercel.app/](use json-server for backend because not have Vercel APP)*
 - **API Documentation**: `http://localhost:7070` *(Local Development)*
 
+## Drive video link : https://drive.google.com/file/d/1qmnWQ4MSPYHOU3rO3-GfyDNe7cumV83k/view?usp=sharing
 ## 🚀 Features
 
 ### 🎨 Landing Page
@@ -77,6 +78,26 @@
 - **Node.js**: 18.17.0 or higher
 - **Package Manager**: npm, yarn, or pnpm
 
+### Local Development Setup
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Copy environment variables:
+```bash
+cp .env.example .env.local
+```
+
+3. Start the development servers:
+```bash
+# Terminal 1: API Server
+npm run json-server
+
+# Terminal 2: Next.js App
+npm run dev
+```
+
 ### Installation
 
 1. **Clone the repository**
@@ -121,9 +142,9 @@ For testing the authentication system:
 
 | Email | Password | Role |
 |-------|----------|------|
-| `alice@demo.com` | `alice123` | Premium User |
-| `bob@demo.com` | `bob123` | Standard User |
-| `admin@demo.com` | `admin123` | Administrator |
+| `alice@demo.com` | `Alice123?` | Premium User |
+| `bob@demo.com` | `Bob123456?` | Standard User |
+
 
 ## 📡 API Documentation
 
