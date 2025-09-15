@@ -1,0 +1,427 @@
+{
+  "navigation": {
+    "home": "Home",
+    "markets": "Markets",
+    "portfolio": "Portfolio",
+    "orders": "Orders",
+    "transfers": "Transfers",
+    "settings": "Settings",
+    "backToMarkets": "Back to Markets",
+    "backToHome": "Back to Home"
+  },
+  "landing": {
+    "hero": {
+      "title": "Next-Generation",
+      "subtitle": "Crypto Exchange",
+      "description": "Trade cryptocurrencies with advanced tools, real-time data, and institutional-grade security.",
+      "getStarted": "Get Started",
+      "learnMore": "Learn More"
+    },
+    "features": {
+      "title": "Why Choose",
+      "subtitle": "Built for traders who demand the best. Experience the future of cryptocurrency trading.",
+      "cta": "Join 500,000+ traders worldwide",
+      "secure": {
+        "title": "Bank-Level Security",
+        "description": "Multi-signature wallets, cold storage, and advanced encryption protect your assets 24/7."
+      },
+      "lightning": {
+        "title": "Lightning Fast",
+        "description": "Execute trades in milliseconds with our high-performance matching engine."
+      },
+      "mobile": {
+        "title": "Mobile First",
+        "description": "Trade anywhere with our responsive design and mobile app coming soon."
+      },
+      "advanced": {
+        "title": "Advanced Analytics",
+        "description": "Professional trading tools with real-time charts and market insights."
+      },
+      "defi": {
+        "title": "DeFi Integration",
+        "description": "Access decentralized finance protocols directly from our platform."
+      },
+      "global": {
+        "title": "Global Access",
+        "description": "Trade 24/7 with support for multiple languages and currencies."
+      }
+    },
+    "stats": {
+      "users": "Active Users",
+      "volume": "24h Volume",
+      "markets": "Markets",
+      "uptime": "Uptime",
+      "tradingFee": "Trading Fee"
+    }
+  },
+  "auth": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to your Subex account",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign In",
+    "signingIn": "Signing In...",
+    "demoAccounts": "Demo Accounts",
+    "validation": {
+      "emailInvalid": "Please enter a valid email",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "requirements": "Password Requirements",
+      "minLength": "At least 8 characters",
+      "uppercase": "One uppercase letter (A-Z)",
+      "lowercase": "One lowercase letter (a-z)",
+      "number": "One number (0-9)",
+      "special": "One special character (!@#$%^&*)"
+    },
+    "errors": {
+      "invalidCredentials": "Invalid email or password",
+      "loginFailed": "Login failed. Please try again.",
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email"
+    }
+  },
+  "markets": {
+    "title": "Markets Overview",
+    "subtitle": "Track all cryptocurrency markets",
+    "backToMarkets": "Back to Markets",
+    "noChartData": "No chart data available for",
+    "columns": {
+      "market": "Market",
+      "price": "Price",
+      "change": "24h Change",
+      "high": "24h High",
+      "low": "24h Low",
+      "volume": "Volume"
+    },
+    "filters": {
+      "all": "All Markets",
+      "favorites": "Favorites",
+      "search": "Search markets..."
+    }
+  },
+  "trade": {
+    "orderbook": "Order Book",
+    "recentTrades": "Recent Trades",
+    "chart": "Chart",
+    "buy": "Buy",
+    "sell": "Sell",
+    "price": "Price",
+    "amount": "Amount",
+    "total": "Total",
+    "placeOrder": "Place Order",
+    "market": "Market",
+    "limit": "Limit",
+    "balance": "Balance"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Manage your crypto assets",
+    "totalBalance": "Total Balance",
+    "totalValue": "Total Portfolio Value",
+    "pnl": "24h P&L",
+    "assets": "Assets",
+    "balance": "Balance",
+    "value": "Value",
+    "showBalance": "Show Balance",
+    "hideBalance": "Hide Balance"
+  },
+  "orders": {
+    "title": "Orders",
+    "subtitle": "Manage your trading orders",
+    "tabs": {
+      "all": "All",
+      "open": "Open",
+      "filled": "Filled",
+      "cancelled": "Cancelled"
+    },
+    "columns": {
+      "market": "Market",
+      "side": "Side",
+      "type": "Type",
+      "price": "Price",
+      "amount": "Amount",
+      "filled": "Filled",
+      "status": "Status",
+      "time": "Time",
+      "actions": "Actions"
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "export": "Export CSV"
+    },
+    "filters": {
+      "side": "Side",
+      "symbol": "Symbol",
+      "allSides": "All Sides",
+      "allSymbols": "All Symbols"
+    },
+    "stats": {
+      "total": "Total Orders",
+      "open": "Open Orders",
+      "filled": "Filled Orders",
+      "cancelled": "Cancelled Orders"
+    }
+  },
+  "transfers": {
+    "title": "Transfers",
+    "subtitle": "Deposit and withdraw your crypto assets",
+    "tabs": {
+      "history": "History",
+      "deposit": "Deposit",
+      "withdraw": "Withdraw"
+    },
+    "deposit": {
+      "title": "Deposit Crypto",
+      "selectAsset": "Select Asset",
+      "selectNetwork": "Select Network",
+      "generateAddress": "Generate Deposit Address",
+      "address": "Deposit Address",
+      "important": "Important",
+      "warnings": {
+        "onlySend": "Only send {asset} to this address",
+        "minimum": "Minimum deposit: {amount} {asset}",
+        "network": "Network: {network}",
+        "confirmations": "Deposits will be credited after network confirmations"
+      }
+    },
+    "withdraw": {
+      "title": "Withdraw Crypto",
+      "address": "Withdrawal Address",
+      "amount": "Amount",
+      "available": "Available: {amount} {asset}",
+      "fee": "Withdrawal Fee",
+      "youWillReceive": "You will receive",
+      "submit": "Submit Withdrawal",
+      "tag": "Tag (Optional)"
+    },
+    "history": {
+      "filters": "Filters",
+      "type": "Type",
+      "status": "Status",
+      "asset": "Asset",
+      "allTypes": "All Types",
+      "depositOnly": "Deposit Only",
+      "withdrawOnly": "Withdraw Only",
+      "allStatus": "All Status",
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "completed": "Completed",
+      "failed": "Failed",
+      "searchAsset": "Search asset..."
+    },
+    "stats": {
+      "total": "Total Transfers",
+      "deposits": "Deposits",
+      "withdrawals": "Withdrawals",
+      "pending": "Pending"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account preferences",
+    "tabs": {
+      "general": "General",
+      "profile": "Profile",
+      "security": "Security",
+      "notifications": "Notifications"
+    },
+    "general": {
+      "title": "General Settings",
+      "theme": {
+        "title": "Theme",
+        "description": "Choose your preferred theme"
+      },
+      "language": {
+        "title": "Language",
+        "description": "Select your preferred language"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "showBalance": {
+          "title": "Show Balance",
+          "description": "Display your portfolio balance"
+        },
+        "showPortfolio": {
+          "title": "Show Portfolio",
+          "description": "Display your asset holdings"
+        },
+        "publicProfile": {
+          "title": "Public Profile",
+          "description": "Make your profile visible to others"
+        }
+      }
+    },
+    "profile": {
+      "title": "Profile Information",
+      "edit": "Edit Profile",
+      "cancel": "Cancel",
+      "save": "Save Changes",
+      "saving": "Saving...",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "country": "Country",
+      "memberSince": "Member Since"
+    },
+    "security": {
+      "title": "Security Settings",
+      "twoFactor": {
+        "title": "Two-Factor Authentication",
+        "description": "Add an extra layer of security to your account"
+      },
+      "verification": {
+        "title": "Verification Status",
+        "email": "Email Verification",
+        "phone": "Phone Verification",
+        "verified": "Verified",
+        "pending": "Pending",
+        "notVerified": "Not Verified",
+        "notProvided": "Not provided"
+      },
+      "changePassword": {
+        "title": "Change Password",
+        "current": "Current Password",
+        "new": "New Password",
+        "confirm": "Confirm New Password",
+        "change": "Change Password",
+        "changing": "Changing..."
+      }
+    },
+    "notifications": {
+      "title": "Notification Preferences",
+      "email": {
+        "title": "Email Notifications",
+        "description": "Receive notifications via email"
+      },
+      "push": {
+        "title": "Push Notifications",
+        "description": "Receive push notifications in browser"
+      },
+      "trading": {
+        "title": "Trading Alerts",
+        "description": "Get notified about order executions and market changes"
+      },
+      "news": {
+        "title": "News & Updates",
+        "description": "Receive news and platform updates"
+      }
+    },
+    "save": "Save Settings",
+    "saving": "Saving...",
+    "saved": "Saved!",
+    "changesApplied": "Changes will be applied immediately"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "export": "Export",
+    "import": "Import",
+    "refresh": "Refresh",
+    "noData": "No data available",
+    "tryAgain": "Try again",
+    "backToTop": "Back to top",
+    "Markets Overview": "Markets Overview",
+    "Track all cryptocurrency markets": "Track all cryptocurrency markets",
+    "Portfolio": "Portfolio",
+    "Orders": "Orders",
+    "Transfers": "Transfers",
+    "Settings": "Settings",
+    "Back to Home": "Back to Home",
+    "Status": "Status",
+    "Current Price": "Current Price",
+    "24h Change": "24h Change",
+    "24h Volume": "24h Volume",
+    "Trade": "Trade",
+    "No markets available": "No markets available",
+    "History": "History",
+    "Deposit": "Deposit", 
+    "Withdraw": "Withdraw",
+    "Time": "Time",
+    "Asset": "Asset",
+    "Amount": "Amount",
+    "Address": "Address",
+    "Type": "Type",
+    "Pending": "Pending",
+    "Confirmed": "Confirmed", 
+    "Completed": "Completed",
+    "Failed": "Failed",
+    "Total": "Total",
+    "Available": "Available",
+    "Balance": "Balance",
+    "Price": "Price",
+    "Buy": "Buy",
+    "Sell": "Sell",
+    "Market": "Market",
+    "Limit": "Limit",
+    "Loading": "Loading",
+    "Error": "Error",
+    "Success": "Success",
+    "Manage your crypto assets": "Manage your crypto assets",
+    "Back to Markets": "Back to Markets",
+    "Total Portfolio Value": "Total Portfolio Value",
+    "Total Assets": "Total Assets",
+    "with balance": "with balance",
+    "Asset Balances": "Asset Balances",
+    "Hide small balances": "Hide small balances",
+    "In Orders": "In Orders",
+    "USD Value": "USD Value",
+    "Actions": "Actions",
+    "Unknown": "Unknown",
+    "No balances to display": "No balances to display",
+    "Order History": "Order History",
+    "Manage your trading orders": "Manage your trading orders",
+    "Total Orders": "Total Orders",
+    "Open Orders": "Open Orders",
+    "Filled Orders": "Filled Orders",
+    "Success Rate": "Success Rate",
+    "All": "All",
+    "Open": "Open",
+    "Cancelled": "Cancelled",
+    "Filters": "Filters",
+    "Export": "Export",
+    "Side": "Side",
+    "All Sides": "All Sides",
+    "Buy Only": "Buy Only",
+    "Sell Only": "Sell Only",
+    "Symbol": "Symbol",
+    "searchSymbol": "Search symbol...",
+    "Clear Filters": "Clear Filters",
+    "Side/Type": "Side/Type",
+    "Quantity": "Quantity",
+    "BUY": "BUY",
+    "SELL": "SELL",
+    "market": "market",
+    "limit": "limit",
+    "open": "open",
+    "filled": "filled",
+    "cancelled": "cancelled",
+    "partial": "partial",
+    "Cancel": "Cancel",
+    "No orders found": "No orders found",
+    "No": "No",
+    "order-word": "orders",
+    "Start trading to see your orders here": "Start trading to see your orders here",
+    "loadingTransfers": "Loading transfers...",
+    "Deposit and withdraw your crypto assets": "Deposit and withdraw your crypto assets",
+    "Total Transfers": "Total Transfers",
+    "Deposits": "Deposits",
+    "Withdrawals": "Withdrawals",
+    "Transfer History": "Transfer History",
+    "loadingSettings": "Loading settings...",
+    "loadingPortfolio": "Loading portfolio...",
+    "loadingOrders": "Loading orders..."
+  }
+
+}

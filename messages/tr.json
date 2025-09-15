@@ -1,0 +1,350 @@
+{
+  "navigation": {
+    "home": "Ana Sayfa",
+    "markets": "Piyasalar",
+    "portfolio": "Portföy",
+    "orders": "Emirler",
+    "transfers": "Transferler",
+    "settings": "Ayarlar"
+  },
+  "landing": {
+    "hero": {
+      "title": "Kripto Paranın",
+      "subtitle": "Geleceği",
+      "subtitle2": "Kripto Borsa",
+     "order-word": "emir",
+  "Start trading to see your orders here": "Emirlerinizi görmek için işlem yapmaya başlayın",
+  "loadingTransfers": "Transferler yükleniyor...",
+  "Deposit and withdraw your crypto assets": "Kripto varlıklarınızı yatırın ve çekin",
+  "Total Transfers": "Toplam Transfer",
+  "Deposits": "Yatırmalar",
+  "Withdrawals": "Çekmeler",
+  "Transfer History": "Transfer Geçmişi",
+  "loadingSettings": "Ayarlar yükleniyor...",
+  "loadingPortfolio": "Portföy yükleniyor...",
+  "loadingOrders": "Emirler yükleniyor...", "description": "Gelişmiş araçlar, gerçek zamanlı veriler ve kurumsal düzeyde güvenlik ile kripto para ticareti yapın.",
+      "getStarted": "Başlayın",
+      "learnMore": "Daha Fazla Öğren"
+    },
+    "features": {
+      "title": "Neden",
+      "subtitle": "En iyisini isteyen yatırımcılar için tasarlandı. Kripto para ticaretinin geleceğini deneyimleyin.",
+      "cta": "Dünya çapında 500,000+ yatırımcıya katılın",
+      "secure": {
+        "title": "Banka Seviyesi Güvenlik",
+        "description": "Çoklu imza cüzdanları, soğuk depolama ve gelişmiş şifreleme ile varlıklarınızı 7/24 koruyoruz."
+      },
+      "lightning": {
+        "title": "Yıldırım Hızında",
+        "description": "Yüksek performans eşleştirme motorumuz ile milisaniyeler içinde işlem gerçekleştirin."
+      },
+      "mobile": {
+        "title": "Mobil Öncelikli",
+        "description": "Duyarlı tasarımımız ve yakında gelecek mobil uygulamamız ile her yerden ticaret yapın."
+      },
+      "advanced": {
+        "title": "Gelişmiş Analitik",
+        "description": "Gerçek zamanlı grafikler ve piyasa öngörüleri ile profesyonel ticaret araçları."
+      },
+      "defi": {
+        "title": "DeFi Entegrasyonu",
+        "description": "Merkeziyetsiz finans protokollerine doğrudan platformumuzdan erişin."
+      },
+      "global": {
+        "title": "Küresel Erişim",
+        "description": "Çok dil ve para birimi desteği ile 7/24 ticaret yapın."
+      }
+    },
+    "stats": {
+      "users": "Aktif Kullanıcı",
+      "volume": "24s Hacim",
+      "markets": "Piyasa",
+      "uptime": "Çalışma Süresi",
+      "tradingFee": "İşlem Ücreti"
+    }
+  },
+  "auth": {
+    "title": "Tekrar Hoş Geldiniz",
+    "subtitle": "Subex hesabınıza giriş yapın",
+    "email": "E-posta",
+    "password": "Şifre",
+    "signIn": "Giriş Yap",
+    "signingIn": "Giriş Yapılıyor...",
+    "demoAccounts": "Demo Hesaplar",
+    "validation": {
+      "emailInvalid": "Lütfen geçerli bir e-posta girin",
+      "passwordTooShort": "Şifre en az 8 karakter olmalıdır",
+      "requirements": "Şifre Gereksinimleri",
+      "minLength": "En az 8 karakter",
+      "uppercase": "Bir büyük harf (A-Z)",
+      "lowercase": "Bir küçük harf (a-z)",
+      "number": "Bir rakam (0-9)",
+      "special": "Bir özel karakter (!@#$%^&*)"
+    },
+    "errors": {
+      "invalidCredentials": "Geçersiz e-posta veya şifre",
+      "loginFailed": "Giriş başarısız. Lütfen tekrar deneyin.",
+      "required": "Bu alan zorunludur",
+      "invalidEmail": "Lütfen geçerli bir e-posta girin"
+    }
+  },
+  "markets": {
+    "title": "Piyasa Genel Bakış",
+    "subtitle": "Tüm kripto para piyasalarını takip edin",
+    "backToMarkets": "Piyasalara Dön",
+    "noChartData": "Grafik verisi bulunmuyor:",
+    "columns": {
+      "market": "Piyasa",
+      "price": "Fiyat",
+      "change": "24s Değişim",
+      "high": "24s Yüksek",
+      "low": "24s Düşük",
+      "volume": "Hacim"
+    },
+    "filters": {
+      "all": "Tüm Piyasalar",
+      "favorites": "Favoriler",
+      "search": "Piyasa ara..."
+    }
+  },
+  "trade": {
+    "orderbook": "Emir Defteri",
+    "recentTrades": "Son İşlemler",
+    "buy": "Al",
+    "sell": "Sat",
+    "price": "Fiyat",
+    "amount": "Miktar",
+    "total": "Toplam",
+    "placeOrder": "Emir Ver",
+    "placingOrder": "Emir Veriliyor...",
+    "side": "Taraf",
+    "time": "Zaman",
+    "orderTypes": {
+      "market": "Piyasa",
+      "limit": "Limit",
+      "stopLimit": "Stop Limit"
+    }
+  },
+  "portfolio": {
+    "title": "Portföy Genel Bakış",
+    "totalBalance": "Toplam Bakiye",
+    "availableBalance": "Kullanılabilir Bakiye",
+    "inOrders": "Emirlerde",
+    "pnl": "K/Z",
+    "assets": "Varlıklar",
+    "allocation": "Dağılım",
+    "performance": "Performans",
+    "columns": {
+      "asset": "Varlık",
+      "total": "Toplam",
+      "available": "Kullanılabilir",
+      "inOrder": "Emirde",
+      "btcValue": "BTC Değeri",
+      "usdValue": "USD Değeri"
+    }
+  },
+  "orders": {
+    "title": "Emir Geçmişi",
+    "openOrders": "Açık Emirler",
+    "orderHistory": "Emir Geçmişi",
+    "tradeHistory": "İşlem Geçmişi",
+    "columns": {
+      "date": "Tarih",
+      "market": "Piyasa",
+      "type": "Tip",
+      "side": "Taraf",
+      "amount": "Miktar",
+      "price": "Fiyat",
+      "filled": "Doldurulan",
+      "total": "Toplam",
+      "status": "Durum"
+    },
+    "status": {
+      "new": "Yeni",
+      "partiallyFilled": "Kısmen Dolduruldu",
+      "filled": "Dolduruldu",
+      "canceled": "İptal Edildi",
+      "rejected": "Reddedildi"
+    },
+    "filters": {
+      "all": "Tüm Emirler",
+      "open": "Açık",
+      "filled": "Dolduruldu",
+      "canceled": "İptal Edildi"
+    }
+  },
+  "transfers": {
+    "title": "Transfer Genel Bakış",
+    "deposit": "Yatırma",
+    "withdraw": "Çekme",
+    "history": "Geçmiş",
+    "depositAddress": "Yatırma Adresi",
+    "withdrawalAddress": "Çekme Adresi",
+    "amount": "Miktar",
+    "network": "Ağ",
+    "fee": "Ücret",
+    "total": "Toplam",
+    "minimum": "Minimum",
+    "maximum": "Maksimum",
+    "generateAddress": "Adres Oluştur",
+    "copyAddress": "Adresi Kopyala",
+    "addressCopied": "Adres kopyalandı!",
+    "submit": "Gönder",
+    "submitting": "Gönderiliyor...",
+    "confirmWithdrawal": "Çekmeyi Onayla",
+    "columns": {
+      "time": "Zaman",
+      "type": "Tip",
+      "asset": "Varlık",
+      "amount": "Miktar",
+      "address": "Adres",
+      "txid": "İşlem ID",
+      "status": "Durum",
+      "confirmations": "Onaylar"
+    },
+    "status": {
+      "pending": "Beklemede",
+      "processing": "İşleniyor",
+      "completed": "Tamamlandı",
+      "failed": "Başarısız",
+      "canceled": "İptal Edildi"
+    },
+    "types": {
+      "deposit": "Yatırma",
+      "withdraw": "Çekme"
+    }
+  },
+  "settings": {
+    "title": "Hesap Ayarları",
+    "tabs": {
+      "profile": "Profil",
+      "security": "Güvenlik",
+      "preferences": "Tercihler",
+      "api": "API"
+    },
+    "personalInfo": {
+      "title": "Kişisel Bilgiler",
+      "firstName": "Ad",
+      "lastName": "Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "country": "Ülke",
+      "save": "Kaydet",
+      "saving": "Kaydediliyor..."
+    },
+    "security": {
+      "title": "Güvenlik Ayarları",
+      "changePassword": "Şifre Değiştir",
+      "currentPassword": "Mevcut Şifre",
+      "newPassword": "Yeni Şifre",
+      "confirmPassword": "Şifreyi Onayla",
+      "twoFactor": {
+        "title": "İki Faktörlü Kimlik Doğrulama",
+        "description": "Hesabınıza ek güvenlik katmanı ekleyin",
+        "enable": "Etkinleştir",
+        "disable": "Devre Dışı Bırak",
+        "status": "Durum"
+      }
+    },
+    "preferences": {
+      "title": "Tercihler",
+      "language": "Dil",
+      "timezone": "Saat Dilimi",
+      "currency": "Para Birimi",
+      "notifications": "Bildirimler",
+      "emailNotifications": "E-posta Bildirimleri",
+      "smsNotifications": "SMS Bildirimleri"
+    },
+    "api": {
+      "title": "API Ayarları",
+      "description": "Programlı erişim için API anahtarları oluşturun",
+      "createKey": "API Anahtarı Oluştur",
+      "keyName": "Anahtar Adı",
+      "permissions": "İzinler",
+      "readOnly": "Sadece Okuma",
+      "trading": "Ticaret",
+      "withdrawal": "Çekme"
+    }
+  },
+  "Markets Overview": "Piyasa Genel Bakış",
+  "Track all cryptocurrency markets": "Tüm kripto para piyasalarını takip edin",
+  "Portfolio": "Portföy",
+  "Orders": "Emirler",
+  "Transfers": "Transferler",
+  "Settings": "Ayarlar",
+  "Back to Home": "Ana Sayfaya Dön",
+  "Status": "Durum",
+  "Current Price": "Güncel Fiyat",
+  "24h Change": "24s Değişim",
+  "24h Volume": "24s Hacim",
+  "Trade": "İşlem Yap",
+  "No markets available": "Mevcut piyasa bulunmuyor",
+  "History": "Geçmiş",
+  "Deposit": "Yatırma",
+  "Withdraw": "Çekme", 
+  "Time": "Zaman",
+  "Asset": "Varlık",
+  "Amount": "Miktar",
+  "Address": "Adres",
+  "Type": "Tip",
+  "Pending": "Beklemede",
+  "Confirmed": "Onaylandı",
+  "Completed": "Tamamlandı", 
+  "Failed": "Başarısız",
+  "Total": "Toplam",
+  "Available": "Kullanılabilir",
+  "Balance": "Bakiye",
+  "Price": "Fiyat",
+  "Buy": "Al",
+  "Sell": "Sat",
+  "Market": "Piyasa",
+  "Limit": "Limit",
+  "Loading": "Yükleniyor",
+  "Error": "Hata",
+  "Success": "Başarılı",
+  "Manage your crypto assets": "Kripto varlıklarınızı yönetin",
+  "Back to Markets": "Piyasalara Dön",
+  "Total Portfolio Value": "Toplam Portföy Değeri",
+  "Total Assets": "Toplam Varlık",
+  "with balance": "bakiyeli",
+  "Asset Balances": "Varlık Bakiyeleri",
+  "Hide small balances": "Küçük bakiyeleri gizle",
+  "In Orders": "Emirlerde",
+  "USD Value": "USD Değeri",
+  "Actions": "İşlemler",
+  "Unknown": "Bilinmeyen",
+  "No balances to display": "Gösterilecek bakiye bulunmuyor",
+  "Order History": "Emir Geçmişi",
+  "Manage your trading orders": "İşlem emirlerinizi yönetin",
+  "Total Orders": "Toplam Emirler",
+  "Open Orders": "Açık Emirler",
+  "Filled Orders": "Doldurulmuş Emirler",
+  "Success Rate": "Başarı Oranı",
+  "All": "Tümü",
+  "Open": "Açık",
+  "Cancelled": "İptal Edildi",
+  "Filters": "Filtreler",
+  "Export": "Dışa Aktar",
+  "Side": "Taraf",
+  "All Sides": "Tüm Taraflar",
+  "Buy Only": "Sadece Alış",
+  "Sell Only": "Sadece Satış",
+  "Symbol": "Sembol",
+  "searchSymbol": "Sembol ara...",
+  "Clear Filters": "Filtreleri Temizle",
+  "Side/Type": "Taraf/Tip",
+  "Quantity": "Miktar",
+  "BUY": "AL",
+  "SELL": "SAT",
+  "market": "piyasa",
+  "limit": "limit",
+  "open": "açık",
+  "filled": "dolduruldu",
+  "cancelled": "iptal edildi",
+  "partial": "kısmen",
+  "Cancel": "İptal Et",
+  "No orders found": "Emir bulunamadı",
+  "No": "Hiç",
+  "order-word": "emir",
+  "Start trading to see your orders here": "Emirlerinizi görmek için işlem yapmaya başlayın"
+}

@@ -1,0 +1,18 @@
+{
+  "/api/v1/markets": "/markets",
+  "/api/v1/markets/:marketId/orderbook": "/orderbooks?symbol=:marketId",
+  "/api/v1/markets/:marketId/trades": "/trades?symbol=:marketId",
+  "/api/v1/markets/:marketId/candles/:interval": "/candles?symbol=:marketId&interval=:interval",
+  "/api/v1/markets/:marketId/ticker": "/tickers?symbol=:marketId",
+  "/api/v1/tickers": "/tickers",
+  "/api/v1/config": "/config",
+  "/api/v1/assets": "/assets",
+  "/api/v1/login": "/login",
+  "/api/v1/me": "/me",
+  "/api/v1/users": "/users",
+  "/api/v1/balances": "/balances",
+  "/api/v1/orders": "/orders",
+  "/api/v1/addresses": "/addresses",
+  "/api/v1/transfers": "/transfers",
+  "/api/v1/*": "/$1"
+}

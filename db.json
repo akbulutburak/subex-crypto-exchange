@@ -1,0 +1,1340 @@
+{
+  "config": [
+    {
+      "id": 1,
+      "siteName": "Subex Exchange",
+      "theme": "dark",
+      "maintenanceMode": false,
+      "tradingEnabled": true
+    }
+  ],
+  "assets": [
+    {
+      "id": "BTC",
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "decimals": 8,
+      "icon": "₿",
+      "isActive": true,
+      "color": "#F7931A",
+      "rank": 1
+    },
+    {
+      "id": "ETH",
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "decimals": 18,
+      "icon": "Ξ",
+      "isActive": true,
+      "color": "#627EEA",
+      "rank": 2
+    },
+    {
+      "id": "USDT",
+      "name": "Tether",
+      "symbol": "USDT",
+      "decimals": 6,
+      "icon": "₮",
+      "isActive": true,
+      "color": "#26A17B",
+      "rank": 3
+    },
+    {
+      "id": "BNB",
+      "name": "BNB",
+      "symbol": "BNB",
+      "decimals": 8,
+      "icon": "🔶",
+      "isActive": true,
+      "color": "#F3BA2F",
+      "rank": 4
+    },
+    {
+      "id": "XRP",
+      "name": "XRP",
+      "symbol": "XRP",
+      "decimals": 6,
+      "icon": "◉",
+      "isActive": true,
+      "color": "#23292F",
+      "rank": 5
+    },
+    {
+      "id": "ADA",
+      "name": "Cardano",
+      "symbol": "ADA",
+      "decimals": 6,
+      "icon": "₳",
+      "isActive": true,
+      "color": "#0033AD",
+      "rank": 6
+    },
+    {
+      "id": "DOGE",
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "decimals": 8,
+      "icon": "Ð",
+      "isActive": true,
+      "color": "#C2A633",
+      "rank": 7
+    },
+    {
+      "id": "SOL",
+      "name": "Solana",
+      "symbol": "SOL",
+      "decimals": 9,
+      "icon": "◎",
+      "isActive": true,
+      "color": "#00FFA3",
+      "rank": 8
+    }
+  ],
+  "login": [
+    {
+      "id": 1,
+      "email": "alice@demo.com",
+      "password": "Alice123?",
+      "sessionId": "session_001"
+    },
+    {
+      "id": 2,
+      "email": "bob@demo.com",
+      "password": "Bob123456?",
+      "sessionId": "session_002"
+    }
+  ],
+  "me": [
+    {
+      "id": "session_001",
+      "userId": 1,
+      "createdAt": "2025-09-12T10:00:00Z",
+      "expiresAt": "2025-09-13T10:00:00Z"
+    },
+    {
+      "id": "session_002",
+      "userId": 2,
+      "createdAt": "2025-09-13T09:00:00Z",
+      "expiresAt": "2025-09-14T09:00:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "alice@demo.com",
+      "name": "Alice Johnson",
+      "createdAt": "2025-09-01T00:00:00Z",
+      "isVerified": true
+    },
+    {
+      "id": 2,
+      "email": "bob@demo.com",
+      "name": "Bob Smith",
+      "createdAt": "2025-09-02T00:00:00Z",
+      "isVerified": true
+    }
+  ],
+  "balances": [
+    {
+      "id": 1,
+      "userId": 1,
+      "asset": "BTC",
+      "total": "1.55000000",
+      "available": "1.50000000",
+      "locked": "0.05000000"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "asset": "ETH",
+      "total": "10.200000000000000000",
+      "available": "10.200000000000000000",
+      "locked": "0.000000000000000000"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "asset": "USDT",
+      "total": "5250.500000",
+      "available": "5000.000000",
+      "locked": "250.500000"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "asset": "BTC",
+      "total": "0.75000000",
+      "available": "0.70000000",
+      "locked": "0.05000000"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "asset": "ETH",
+      "total": "5.500000000000000000",
+      "available": "5.500000000000000000",
+      "locked": "0.000000000000000000"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "asset": "USDT",
+      "total": "3200.750000",
+      "available": "3100.000000",
+      "locked": "100.750000"
+    },
+    {
+      "id": 7,
+      "userId": 2,
+      "asset": "BNB",
+      "total": "15.50000000",
+      "available": "15.50000000",
+      "locked": "0.00000000"
+    }
+  ],
+  "markets": [
+    {
+      "id": "BTC-USDT",
+      "baseAsset": "BTC",
+      "quoteAsset": "USDT",
+      "status": "TRADING",
+      "minPrice": "0.01",
+      "maxPrice": "1000000.00",
+      "tickSize": "0.01",
+      "minQty": "0.00001000",
+      "maxQty": "9000.00000000",
+      "stepSize": "0.00001000",
+      "minNotional": "10.00000000"
+    },
+    {
+      "id": "ETH-USDT",
+      "baseAsset": "ETH",
+      "quoteAsset": "USDT",
+      "status": "TRADING",
+      "minPrice": "0.01",
+      "maxPrice": "100000.00",
+      "tickSize": "0.01",
+      "minQty": "0.00100000",
+      "maxQty": "10000.00000000",
+      "stepSize": "0.00100000",
+      "minNotional": "10.00000000"
+    },
+    {
+      "id": "BNB-USDT",
+      "baseAsset": "BNB",
+      "quoteAsset": "USDT",
+      "status": "TRADING",
+      "minPrice": "0.01",
+      "maxPrice": "10000.00",
+      "tickSize": "0.01",
+      "minQty": "0.01000000",
+      "maxQty": "100000.00000000",
+      "stepSize": "0.01000000",
+      "minNotional": "10.00000000"
+    },
+    {
+      "id": "XRP-USDT",
+      "baseAsset": "XRP",
+      "quoteAsset": "USDT",
+      "status": "TRADING",
+      "minPrice": "0.0001",
+      "maxPrice": "1000.00",
+      "tickSize": "0.0001",
+      "minQty": "1.00000000",
+      "maxQty": "1000000.00000000",
+      "stepSize": "1.00000000",
+      "minNotional": "10.00000000"
+    },
+    {
+      "id": "ADA-USDT",
+      "baseAsset": "ADA",
+      "quoteAsset": "USDT",
+      "status": "TRADING",
+      "minPrice": "0.0001",
+      "maxPrice": "100.00",
+      "tickSize": "0.0001",
+      "minQty": "1.00000000",
+      "maxQty": "1000000.00000000",
+      "stepSize": "1.00000000",
+      "minNotional": "10.00000000"
+    },
+    {
+      "id": "DOGE-USDT",
+      "baseAsset": "DOGE",
+      "quoteAsset": "USDT",
+      "status": "TRADING",
+      "minPrice": "0.00001",
+      "maxPrice": "10.00",
+      "tickSize": "0.00001",
+      "minQty": "1.00000000",
+      "maxQty": "10000000.00000000",
+      "stepSize": "1.00000000",
+      "minNotional": "10.00000000"
+    },
+    {
+      "id": "SOL-USDT",
+      "baseAsset": "SOL",
+      "quoteAsset": "USDT",
+      "status": "TRADING",
+      "minPrice": "0.01",
+      "maxPrice": "10000.00",
+      "tickSize": "0.01",
+      "minQty": "0.01000000",
+      "maxQty": "100000.00000000",
+      "stepSize": "0.01000000",
+      "minNotional": "10.00000000"
+    }
+  ],
+  "tickers": [
+    {
+      "id": 1,
+      "symbol": "BTC-USDT",
+      "price": "65420.50",
+      "change": "1250.50",
+      "changePercent": "1.95",
+      "high": "66000.00",
+      "low": "63500.00",
+      "volume": "1250.50000000",
+      "quoteVolume": "81002500.00000000",
+      "openTime": "2025-09-11T00:00:00Z",
+      "closeTime": "2025-09-12T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "symbol": "ETH-USDT",
+      "price": "3485.75",
+      "change": "-45.50",
+      "changePercent": "-1.29",
+      "high": "3580.00",
+      "low": "3420.00",
+      "volume": "5680.50000000",
+      "quoteVolume": "19795600.00000000",
+      "openTime": "2025-09-11T00:00:00Z",
+      "closeTime": "2025-09-12T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "symbol": "BNB-USDT",
+      "price": "578.20",
+      "change": "12.45",
+      "changePercent": "2.20",
+      "high": "585.00",
+      "low": "565.00",
+      "volume": "8950.25000000",
+      "quoteVolume": "5175420.00000000",
+      "openTime": "2025-09-11T00:00:00Z",
+      "closeTime": "2025-09-12T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "symbol": "XRP-USDT",
+      "price": "0.6245",
+      "change": "0.0156",
+      "changePercent": "2.56",
+      "high": "0.6350",
+      "low": "0.6080",
+      "volume": "15420000.00000000",
+      "quoteVolume": "9584520.00000000",
+      "openTime": "2025-09-11T00:00:00Z",
+      "closeTime": "2025-09-12T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "symbol": "ADA-USDT",
+      "price": "0.4685",
+      "change": "-0.0125",
+      "changePercent": "-2.60",
+      "high": "0.4850",
+      "low": "0.4620",
+      "volume": "25840000.00000000",
+      "quoteVolume": "12145680.00000000",
+      "openTime": "2025-09-11T00:00:00Z",
+      "closeTime": "2025-09-12T00:00:00Z"
+    },
+    {
+      "id": 6,
+      "symbol": "DOGE-USDT",
+      "price": "0.08245",
+      "change": "0.00156",
+      "changePercent": "1.93",
+      "high": "0.08450",
+      "low": "0.08020",
+      "volume": "125840000.00000000",
+      "quoteVolume": "10425680.00000000",
+      "openTime": "2025-09-11T00:00:00Z",
+      "closeTime": "2025-09-12T00:00:00Z"
+    },
+    {
+      "id": 7,
+      "symbol": "SOL-USDT",
+      "price": "145.85",
+      "change": "3.24",
+      "changePercent": "2.27",
+      "high": "148.50",
+      "low": "142.20",
+      "volume": "45820.00000000",
+      "quoteVolume": "6684520.00000000",
+      "openTime": "2025-09-11T00:00:00Z",
+      "closeTime": "2025-09-12T00:00:00Z"
+    }
+  ],
+  "orderbooks": [
+    {
+      "id": 1,
+      "symbol": "BTC-USDT",
+      "lastUpdateId": 1625097,
+      "bids": [
+        [
+          "65410.00",
+          "0.15000000"
+        ],
+        [
+          "65400.00",
+          "0.25000000"
+        ],
+        [
+          "65390.00",
+          "0.50000000"
+        ],
+        [
+          "65380.00",
+          "1.20000000"
+        ],
+        [
+          "65370.00",
+          "0.75000000"
+        ],
+        [
+          "65360.00",
+          "2.10000000"
+        ],
+        [
+          "65350.00",
+          "0.85000000"
+        ],
+        [
+          "65340.00",
+          "1.45000000"
+        ],
+        [
+          "65330.00",
+          "0.95000000"
+        ],
+        [
+          "65320.00",
+          "2.25000000"
+        ]
+      ],
+      "asks": [
+        [
+          "65420.50",
+          "0.20000000"
+        ],
+        [
+          "65430.00",
+          "0.35000000"
+        ],
+        [
+          "65440.00",
+          "0.65000000"
+        ],
+        [
+          "65450.00",
+          "1.10000000"
+        ],
+        [
+          "65460.00",
+          "0.85000000"
+        ],
+        [
+          "65470.00",
+          "1.75000000"
+        ],
+        [
+          "65480.00",
+          "0.95000000"
+        ],
+        [
+          "65490.00",
+          "1.30000000"
+        ],
+        [
+          "65500.00",
+          "2.15000000"
+        ],
+        [
+          "65510.00",
+          "1.85000000"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "symbol": "ETH-USDT",
+      "lastUpdateId": 1625098,
+      "bids": [
+        [
+          "3480.00",
+          "1.50000000"
+        ],
+        [
+          "3475.00",
+          "2.25000000"
+        ],
+        [
+          "3470.00",
+          "3.50000000"
+        ],
+        [
+          "3465.00",
+          "5.20000000"
+        ],
+        [
+          "3460.00",
+          "4.75000000"
+        ],
+        [
+          "3455.00",
+          "6.10000000"
+        ],
+        [
+          "3450.00",
+          "3.85000000"
+        ],
+        [
+          "3445.00",
+          "7.45000000"
+        ],
+        [
+          "3440.00",
+          "5.95000000"
+        ],
+        [
+          "3435.00",
+          "8.25000000"
+        ]
+      ],
+      "asks": [
+        [
+          "3485.75",
+          "2.20000000"
+        ],
+        [
+          "3490.00",
+          "1.35000000"
+        ],
+        [
+          "3495.00",
+          "4.65000000"
+        ],
+        [
+          "3500.00",
+          "3.10000000"
+        ],
+        [
+          "3505.00",
+          "5.85000000"
+        ],
+        [
+          "3510.00",
+          "2.75000000"
+        ],
+        [
+          "3515.00",
+          "6.95000000"
+        ],
+        [
+          "3520.00",
+          "4.30000000"
+        ],
+        [
+          "3525.00",
+          "7.15000000"
+        ],
+        [
+          "3530.00",
+          "3.85000000"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "symbol": "BNB-USDT",
+      "lastUpdateId": 1625099,
+      "bids": [
+        [
+          "578.00",
+          "5.50000000"
+        ],
+        [
+          "577.50",
+          "8.25000000"
+        ],
+        [
+          "577.00",
+          "12.50000000"
+        ],
+        [
+          "576.50",
+          "15.20000000"
+        ],
+        [
+          "576.00",
+          "18.75000000"
+        ],
+        [
+          "575.50",
+          "22.10000000"
+        ],
+        [
+          "575.00",
+          "25.85000000"
+        ],
+        [
+          "574.50",
+          "28.45000000"
+        ],
+        [
+          "574.00",
+          "31.95000000"
+        ],
+        [
+          "573.50",
+          "35.25000000"
+        ]
+      ],
+      "asks": [
+        [
+          "578.20",
+          "6.20000000"
+        ],
+        [
+          "578.50",
+          "9.35000000"
+        ],
+        [
+          "579.00",
+          "13.65000000"
+        ],
+        [
+          "579.50",
+          "17.10000000"
+        ],
+        [
+          "580.00",
+          "20.85000000"
+        ],
+        [
+          "580.50",
+          "24.75000000"
+        ],
+        [
+          "581.00",
+          "28.95000000"
+        ],
+        [
+          "581.50",
+          "32.30000000"
+        ],
+        [
+          "582.00",
+          "36.15000000"
+        ],
+        [
+          "582.50",
+          "39.85000000"
+        ]
+      ]
+    }
+  ],
+  "trades": [
+    {
+      "id": 1,
+      "symbol": "BTC-USDT",
+      "price": "65420.50",
+      "qty": "0.05000000",
+      "quoteQty": "3271.02500000",
+      "time": "2025-09-12T12:05:00Z",
+      "isBuyerMaker": false
+    },
+    {
+      "id": 2,
+      "symbol": "BTC-USDT",
+      "price": "65415.00",
+      "qty": "0.10000000",
+      "quoteQty": "6541.50000000",
+      "time": "2025-09-12T12:04:30Z",
+      "isBuyerMaker": true
+    },
+    {
+      "id": 3,
+      "symbol": "BTC-USDT",
+      "price": "65425.00",
+      "qty": "0.15000000",
+      "quoteQty": "9813.75000000",
+      "time": "2025-09-12T12:04:00Z",
+      "isBuyerMaker": false
+    },
+    {
+      "id": 4,
+      "symbol": "BTC-USDT",
+      "price": "65410.00",
+      "qty": "0.08000000",
+      "quoteQty": "5232.80000000",
+      "time": "2025-09-12T12:03:30Z",
+      "isBuyerMaker": true
+    },
+    {
+      "id": 5,
+      "symbol": "BTC-USDT",
+      "price": "65430.00",
+      "qty": "0.12000000",
+      "quoteQty": "7851.60000000",
+      "time": "2025-09-12T12:03:00Z",
+      "isBuyerMaker": false
+    },
+    {
+      "id": 6,
+      "symbol": "ETH-USDT",
+      "price": "3485.75",
+      "qty": "1.50000000",
+      "quoteQty": "5228.62500000",
+      "time": "2025-09-12T12:05:00Z",
+      "isBuyerMaker": false
+    },
+    {
+      "id": 7,
+      "symbol": "ETH-USDT",
+      "price": "3480.00",
+      "qty": "2.25000000",
+      "quoteQty": "7830.00000000",
+      "time": "2025-09-12T12:04:30Z",
+      "isBuyerMaker": true
+    },
+    {
+      "id": 8,
+      "symbol": "ETH-USDT",
+      "price": "3490.00",
+      "qty": "1.75000000",
+      "quoteQty": "6107.50000000",
+      "time": "2025-09-12T12:04:00Z",
+      "isBuyerMaker": false
+    },
+    {
+      "id": 9,
+      "symbol": "BNB-USDT",
+      "price": "578.20",
+      "qty": "5.50000000",
+      "quoteQty": "3180.10000000",
+      "time": "2025-09-12T12:05:00Z",
+      "isBuyerMaker": false
+    },
+    {
+      "id": 10,
+      "symbol": "BNB-USDT",
+      "price": "578.00",
+      "qty": "8.25000000",
+      "quoteQty": "4768.50000000",
+      "time": "2025-09-12T12:04:30Z",
+      "isBuyerMaker": true
+    }
+  ],
+  "candles": [
+    {
+      "id": 1,
+      "symbol": "BTC-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T12:00:00Z",
+      "closeTime": "2025-09-12T12:01:00Z",
+      "open": "65400.00",
+      "high": "65450.00",
+      "low": "65380.00",
+      "close": "65420.50",
+      "volume": "1.25000000",
+      "quoteVolume": "81775.00000000"
+    },
+    {
+      "id": 2,
+      "symbol": "BTC-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T11:59:00Z",
+      "closeTime": "2025-09-12T12:00:00Z",
+      "open": "65350.00",
+      "high": "65410.00",
+      "low": "65340.00",
+      "close": "65400.00",
+      "volume": "2.15000000",
+      "quoteVolume": "140525.00000000"
+    },
+    {
+      "id": 3,
+      "symbol": "BTC-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T11:58:00Z",
+      "closeTime": "2025-09-12T11:59:00Z",
+      "open": "65320.00",
+      "high": "65365.00",
+      "low": "65310.00",
+      "close": "65350.00",
+      "volume": "1.85000000",
+      "quoteVolume": "120872.50000000"
+    },
+    {
+      "id": 4,
+      "symbol": "BTC-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T11:57:00Z",
+      "closeTime": "2025-09-12T11:58:00Z",
+      "open": "65280.00",
+      "high": "65330.00",
+      "low": "65275.00",
+      "close": "65320.00",
+      "volume": "3.25000000",
+      "quoteVolume": "212212.50000000"
+    },
+    {
+      "id": 5,
+      "symbol": "BTC-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T11:56:00Z",
+      "closeTime": "2025-09-12T11:57:00Z",
+      "open": "65250.00",
+      "high": "65290.00",
+      "low": "65240.00",
+      "close": "65280.00",
+      "volume": "2.75000000",
+      "quoteVolume": "179487.50000000"
+    },
+    {
+      "id": 6,
+      "symbol": "ETH-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T12:00:00Z",
+      "closeTime": "2025-09-12T12:01:00Z",
+      "open": "3480.00",
+      "high": "3490.00",
+      "low": "3475.00",
+      "close": "3485.75",
+      "volume": "15.25000000",
+      "quoteVolume": "53156.87500000"
+    },
+    {
+      "id": 7,
+      "symbol": "ETH-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T11:59:00Z",
+      "closeTime": "2025-09-12T12:00:00Z",
+      "open": "3465.00",
+      "high": "3485.00",
+      "low": "3460.00",
+      "close": "3480.00",
+      "volume": "22.15000000",
+      "quoteVolume": "76924.25000000"
+    },
+    {
+      "id": 8,
+      "symbol": "BNB-USDT",
+      "interval": "1m",
+      "openTime": "2025-09-12T12:00:00Z",
+      "closeTime": "2025-09-12T12:01:00Z",
+      "open": "577.50",
+      "high": "579.00",
+      "low": "577.00",
+      "close": "578.20",
+      "volume": "45.25000000",
+      "quoteVolume": "26165.75000000"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "symbol": "BTC-USDT",
+      "side": "buy",
+      "type": "limit",
+      "status": "open",
+      "price": "44750.00",
+      "quantity": "0.05000000",
+      "filled": "0.00000000",
+      "remaining": "0.05000000",
+      "createdAt": "2025-09-12T11:05:00Z",
+      "updatedAt": "2025-09-12T11:05:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "symbol": "ETH-USDT",
+      "side": "sell",
+      "type": "limit",
+      "status": "filled",
+      "price": "2550.00",
+      "quantity": "2.00000000",
+      "filled": "2.00000000",
+      "remaining": "0.00000000",
+      "createdAt": "2025-09-11T14:22:00Z",
+      "updatedAt": "2025-09-11T14:25:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "symbol": "BTC-USDT",
+      "side": "buy",
+      "type": "market",
+      "status": "filled",
+      "price": "45000.00",
+      "quantity": "0.10000000",
+      "filled": "0.10000000",
+      "remaining": "0.00000000",
+      "createdAt": "2025-09-10T09:15:00Z",
+      "updatedAt": "2025-09-10T09:15:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "symbol": "ETH-USDT",
+      "side": "buy",
+      "type": "limit",
+      "status": "cancelled",
+      "price": "2400.00",
+      "quantity": "1.50000000",
+      "filled": "0.00000000",
+      "remaining": "1.50000000",
+      "createdAt": "2025-09-09T16:30:00Z",
+      "updatedAt": "2025-09-09T18:45:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "symbol": "BTC-USDT",
+      "side": "sell",
+      "type": "limit",
+      "status": "partial",
+      "price": "45500.00",
+      "quantity": "0.08000000",
+      "filled": "0.03000000",
+      "remaining": "0.05000000",
+      "createdAt": "2025-09-08T13:20:00Z",
+      "updatedAt": "2025-09-08T14:10:00Z"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "symbol": "ETH-USDT",
+      "side": "buy",
+      "type": "limit",
+      "status": "cancelled",
+      "price": "2600.00",
+      "quantity": "1.00000000",
+      "filled": "0.00000000",
+      "remaining": "1.00000000",
+      "createdAt": "2025-09-12T10:15:00Z",
+      "updatedAt": "2025-09-12T10:15:00Z"
+    },
+    {
+      "id": 7,
+      "userId": 2,
+      "symbol": "BTC-USDT",
+      "side": "sell",
+      "type": "market",
+      "status": "filled",
+      "price": "44800.00",
+      "quantity": "0.05000000",
+      "filled": "0.05000000",
+      "remaining": "0.00000000",
+      "createdAt": "2025-09-11T16:45:00Z",
+      "updatedAt": "2025-09-11T16:45:00Z"
+    },
+    {
+      "id": 8,
+      "userId": 2,
+      "symbol": "BNB-USDT",
+      "side": "buy",
+      "type": "limit",
+      "status": "cancelled",
+      "price": "580.00",
+      "quantity": "5.00000000",
+      "filled": "0.00000000",
+      "remaining": "5.00000000",
+      "createdAt": "2025-09-10T14:20:00Z",
+      "updatedAt": "2025-09-10T15:30:00Z"
+    },
+    {
+      "userId": 1,
+      "symbol": "BTC-USDT",
+      "side": "sell",
+      "type": "market",
+      "quantity": 3.75,
+      "status": "cancelled",
+      "filled": 0,
+      "remaining": 3.75,
+      "createdAt": "2025-09-13T18:20:33.324Z",
+      "updatedAt": "2025-09-13T18:20:33.324Z",
+      "id": 9
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "ddwwwef",
+      "userId": 1,
+      "id": 10
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "sell",
+      "type": "market",
+      "amount": "10",
+      "userId": 1,
+      "id": 11
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "12",
+      "userId": 1,
+      "id": 12
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "13",
+      "userId": 1,
+      "id": 13
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "sell",
+      "type": "market",
+      "amount": "123",
+      "userId": 1,
+      "id": 14
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "10",
+      "userId": 1,
+      "id": 15
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "32",
+      "userId": 1,
+      "id": 16
+    },
+    {
+      "marketId": "BTC-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "21",
+      "userId": 1,
+      "id": 17
+    },
+    {
+      "marketId": "BNB-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "10",
+      "userId": 1,
+      "id": 18
+    },
+    {
+      "marketId": "ETH-USDT",
+      "side": "buy",
+      "type": "market",
+      "amount": "123",
+      "userId": 1,
+      "id": 19
+    },
+    {
+      "marketId": "ETH-USDT",
+      "side": "sell",
+      "type": "market",
+      "amount": "23",
+      "userId": 1,
+      "id": 20
+    }
+  ],
+  "addresses": [
+    {
+      "id": 1,
+      "userId": 1,
+      "asset": "BTC",
+      "network": "Bitcoin",
+      "address": "bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh",
+      "tag": null
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "asset": "USDT",
+      "network": "TRON",
+      "address": "TRX123ABC456DEF789GHI012JKL345MNO678PQR901",
+      "tag": null
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "asset": "ETH",
+      "network": "Ethereum",
+      "address": "0x123456789abcdef123456789abcdef123456789a",
+      "tag": null
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "asset": "USDT",
+      "network": "Ethereum",
+      "address": "0x987654321fedcba987654321fedcba987654321f",
+      "tag": null
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "asset": "USDT",
+      "network": "BSC",
+      "address": "0xbsc123456789abcdef123456789abcdef12345678",
+      "tag": null
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "asset": "BTC",
+      "network": "Bitcoin",
+      "address": "bc1qbob123456789abcdef123456789abcdef123456",
+      "tag": null
+    },
+    {
+      "id": 7,
+      "userId": 2,
+      "asset": "ETH",
+      "network": "Ethereum",
+      "address": "0xbob123456789abcdef123456789abcdef12345678",
+      "tag": null
+    },
+    {
+      "id": 8,
+      "userId": 2,
+      "asset": "USDT",
+      "network": "Ethereum",
+      "address": "0xbob987654321fedcba987654321fedcba987654321",
+      "tag": null
+    },
+    {
+      "id": 9,
+      "userId": 2,
+      "asset": "BNB",
+      "network": "BSC",
+      "address": "0xbobbsc123456789abcdef123456789abcdef12345",
+      "tag": null
+    }
+  ],
+  "transfers": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "deposit",
+      "asset": "BTC",
+      "network": "Bitcoin",
+      "amount": "0.50000000",
+      "status": "completed",
+      "txid": "abc123def456ghi789jkl012mno345pqr678stu901vwx234yz",
+      "address": "bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh",
+      "fee": "0.00000000",
+      "confirmations": 6,
+      "requiredConfirmations": 6,
+      "createdAt": "2025-09-11T15:30:00Z",
+      "updatedAt": "2025-09-11T16:45:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "type": "withdraw",
+      "asset": "ETH",
+      "network": "Ethereum",
+      "amount": "2.50000000",
+      "status": "pending",
+      "address": "0x742d35cc6c7e3d8f2b9a8cc123456789abcdef12",
+      "fee": "0.005",
+      "confirmations": 0,
+      "requiredConfirmations": 12,
+      "createdAt": "2025-09-11T18:15:00Z",
+      "updatedAt": "2025-09-11T18:15:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "type": "deposit",
+      "asset": "USDT",
+      "network": "Ethereum",
+      "amount": "1000.000000",
+      "status": "confirmed",
+      "txid": "0xdef789ghi012jkl345mno678pqr901stu234vwx567yza890",
+      "address": "0x123456789abcdef123456789abcdef123456789a",
+      "fee": "0.000000",
+      "confirmations": 8,
+      "requiredConfirmations": 12,
+      "createdAt": "2025-09-11T12:00:00Z",
+      "updatedAt": "2025-09-11T12:30:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "type": "withdraw",
+      "asset": "USDT",
+      "network": "TRON",
+      "amount": "500.000000",
+      "status": "completed",
+      "txid": "xyz987uvw654rst321nop098lmk765ihg432fed109cba876",
+      "address": "TRX123ABC456DEF789GHI012JKL345MNO678PQR901",
+      "fee": "1.000000",
+      "confirmations": 19,
+      "requiredConfirmations": 19,
+      "createdAt": "2025-09-10T14:20:00Z",
+      "updatedAt": "2025-09-10T14:45:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "type": "deposit",
+      "asset": "BTC",
+      "network": "Bitcoin",
+      "amount": "0.10000000",
+      "status": "failed",
+      "address": "bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh",
+      "fee": "0.00000000",
+      "confirmations": 0,
+      "requiredConfirmations": 6,
+      "createdAt": "2025-09-09T09:30:00Z",
+      "updatedAt": "2025-09-09T10:00:00Z"
+    },
+    {
+      "id": 6,
+      "userId": 1,
+      "type": "withdraw",
+      "asset": "ETH",
+      "network": "Ethereum",
+      "amount": "1.25000000",
+      "status": "confirmed",
+      "txid": "0x456789abc012def345ghi678jkl901mno234pqr567stu890",
+      "address": "0x987654321fedcba987654321fedcba987654321f",
+      "fee": "0.005",
+      "confirmations": 15,
+      "requiredConfirmations": 12,
+      "createdAt": "2025-09-08T16:45:00Z",
+      "updatedAt": "2025-09-08T17:15:00Z"
+    },
+    {
+      "id": 8,
+      "userId": 2,
+      "type": "deposit",
+      "asset": "BTC",
+      "network": "Bitcoin",
+      "amount": "0.25000000",
+      "status": "completed",
+      "txid": "def456ghi789jkl012mno345pqr678stu901vwx234yza567",
+      "address": "bc1qbob123456789abcdef123456789abcdef123456",
+      "fee": "0.00000000",
+      "confirmations": 6,
+      "requiredConfirmations": 6,
+      "createdAt": "2025-09-12T14:30:00Z",
+      "updatedAt": "2025-09-12T15:45:00Z"
+    },
+    {
+      "id": 9,
+      "userId": 2,
+      "type": "withdraw",
+      "asset": "USDT",
+      "network": "Ethereum",
+      "amount": "800.000000",
+      "status": "completed",
+      "txid": "0xbob123def456ghi789jkl012mno345pqr678stu901vwx234",
+      "address": "0xbob987654321fedcba987654321fedcba987654321",
+      "fee": "5.000000",
+      "confirmations": 12,
+      "requiredConfirmations": 12,
+      "createdAt": "2025-09-11T11:20:00Z",
+      "updatedAt": "2025-09-11T11:50:00Z"
+    },
+    {
+      "id": 10,
+      "userId": 2,
+      "type": "deposit",
+      "asset": "ETH",
+      "network": "Ethereum",
+      "amount": "3.00000000",
+      "status": "pending",
+      "address": "0xbob123456789abcdef123456789abcdef12345678",
+      "fee": "0.000000",
+      "confirmations": 2,
+      "requiredConfirmations": 12,
+      "createdAt": "2025-09-10T08:15:00Z",
+      "updatedAt": "2025-09-10T08:15:00Z"
+    },
+    {
+      "userId": 1,
+      "type": "deposit",
+      "asset": "BTC",
+      "network": "Bitcoin",
+      "amount": "1",
+      "address": "",
+      "status": "pending",
+      "txid": "FAKE-TX-1757758199880",
+      "createdAt": "2025-09-13T10:09:59.880Z",
+      "id": 7
+    },
+    {
+      "userId": 1,
+      "type": "deposit",
+      "asset": "ETH",
+      "network": "Ethereum",
+      "amount": "1",
+      "address": "",
+      "status": "pending",
+      "txid": "FAKE-TX-1757768196966",
+      "createdAt": "2025-09-13T12:56:36.966Z",
+      "id": 11
+    },
+    {
+      "userId": 2,
+      "type": "withdraw",
+      "asset": "ETH",
+      "network": "Ethereum",
+      "amount": "1",
+      "address": "4prvYrtUbEkLVJPkTngSC8rRmaKvmjK7QaooBnuSNBhD",
+      "status": "pending",
+      "txid": "FAKE-TX-1757788903360",
+      "createdAt": "2025-09-13T18:41:43.360Z",
+      "id": 12
+    },
+    {
+      "userId": 2,
+      "type": "withdraw",
+      "asset": "DOGE",
+      "network": "Ethereum",
+      "amount": "1",
+      "address": "4prvYrtUbEkLVJPkTngSC8rRmaKvmjK7QaooBnuSNBhD",
+      "status": "pending",
+      "txid": "FAKE-TX-1757788916783",
+      "createdAt": "2025-09-13T18:41:56.783Z",
+      "id": 13
+    },
+    {
+      "userId": 2,
+      "type": "withdraw",
+      "asset": "DOGE",
+      "network": "Dogecoin",
+      "amount": "1",
+      "address": "4prvYrtUbEkLVJPkTngSC8rRmaKvmjK7QaooBnuSNBhD",
+      "status": "pending",
+      "txid": "FAKE-TX-1757788923856",
+      "createdAt": "2025-09-13T18:42:03.856Z",
+      "id": 14
+    }
+  ]
+}
